@@ -5,6 +5,7 @@ import { FiBookOpen, FiCode, FiLayers, FiTarget, FiTerminal } from "react-icons/
 import { HiMenuAlt3, HiX } from "react-icons/hi";
 import { useTheme } from "../../hooks/useTheme";
 import { cn } from "../../lib/utils";
+import { BrandLogo } from "../brand/BrandLogo";
 import { Button } from "../ui/button";
 import { buttonVariants } from "../ui/button-variants";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "../ui/tooltip";
@@ -58,23 +59,8 @@ const Navbar = () => {
           )}
         >
           <div className="flex h-14 items-center justify-between px-3 sm:px-4 lg:px-5">
-            <Link
-              to="/"
-              className="group flex shrink-0 items-center gap-3"
-              aria-label="30 Days of C++ home"
-            >
-              <span className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl bg-gradient-to-br from-blue-600 via-violet-600 to-fuchsia-600 font-mono text-xs font-bold text-white shadow-lg shadow-violet-500/20 transition-transform duration-200 group-hover:scale-105">
-                <span className="absolute inset-px rounded-[0.68rem] border border-white/15" />
-                <span className="relative">C+</span>
-              </span>
-              <span className="hidden sm:block">
-                <span className="block text-sm font-bold tracking-[-0.025em] text-slate-950 dark:text-white">
-                  30 Days of C++
-                </span>
-                <span className="block text-[0.66rem] font-medium tracking-wide text-slate-400 dark:text-slate-500">
-                  LEARN · PRACTICE · BUILD
-                </span>
-              </span>
+            <Link to="/" className="group shrink-0" aria-label="Loopcraft home">
+              <BrandLogo className="[&>span:first-child]:h-9 [&>span:first-child]:w-9 [&>span:first-child]:transition-transform [&>span:first-child]:duration-200 group-hover:[&>span:first-child]:scale-105 [&>span:last-child]:hidden sm:[&>span:last-child]:block" />
             </Link>
 
             <nav

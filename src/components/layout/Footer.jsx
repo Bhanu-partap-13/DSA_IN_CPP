@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { FaGithub, FaLinkedinIn, FaTwitter } from "react-icons/fa";
 import { SiBuymeacoffee } from "react-icons/si";
+import { BrandLogo } from "../brand/BrandLogo";
 
 const footerGroups = [
   {
@@ -95,15 +96,11 @@ const Footer = () => (
     <div className="mx-auto max-w-[1440px] px-5 pb-8 pt-16 sm:px-8 sm:pt-20 lg:px-12 lg:pt-24">
       <div className="grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-[1.65fr_repeat(4,minmax(0,1fr))] lg:gap-x-12 xl:gap-x-16">
         <div className="sm:col-span-2 lg:col-span-1">
-          <Link
-            to="/"
-            className="group inline-flex items-center gap-3"
-            aria-label="30 Days of C++ home"
-          >
-            <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-blue-600 to-violet-600 font-mono text-xs font-bold text-white shadow-[0_0_30px_rgba(37,99,235,0.22)] transition-transform duration-200 group-hover:scale-105">
-              C+
-            </span>
-            <span className="text-xl font-bold tracking-[-0.035em]">30 Days of C++</span>
+          <Link to="/" className="group inline-flex" aria-label="Loopcraft home">
+            <BrandLogo
+              inverse
+              className="[&>span:first-child]:transition-transform [&>span:first-child]:duration-200 group-hover:[&>span:first-child]:scale-105 [&>span:last-child>span:first-child]:text-xl"
+            />
           </Link>
 
           <p className="mt-6 max-w-sm text-base leading-7 text-zinc-400">
