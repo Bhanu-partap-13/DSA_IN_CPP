@@ -1,115 +1,96 @@
 import React, { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { FaGithub, FaSun, FaMoon, FaCode, FaStar } from "react-icons/fa";
+import { FaGithub, FaMoon, FaSun } from "react-icons/fa";
 import { HiMenuAlt3, HiX } from "react-icons/hi";
 import { useTheme } from "../contexts/ThemeContext";
+import { Button, buttonVariants } from "./ui/button";
+import { cn } from "../lib/utils";
+
+const navLinks = [
+  { path: "/all-topics", label: "Topics" },
+  { path: "/leetcode", label: "LeetCode" },
+  { path: "/codeforces", label: "Codeforces" },
+  { path: "/oops", label: "OOP" },
+  { path: "/problems", label: "Practice" },
+];
 
 const Navbar = () => {
   const { theme, toggleTheme } = useTheme();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
-
-  const navLinks = [
-    { path: "/", label: "Home" },
-    { path: "/all-topics", label: "Topics" },
-    { path: "/codeforces", label: "Codeforces" },
-    { path: "/oops", label: "OOPS" },
-    { path: "/leetcode", label: "LeetCode" },
-    { path: "/problems", label: "Problems" },
-  ];
-
-  const isActive = (path) => location.pathname === path;
+  const isActive = (path) => location.pathname === path || location.pathname.startsWith(`${path}/`);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/70 dark:bg-gray-900/70 backdrop-blur-xl border-b border-gray-200/50 dark:border-gray-800/50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
-          {/* Logo */}
-          <Link 
-            to="/" 
-            className="flex items-center space-x-2 group"
-          >
-            <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center transform group-hover:scale-110 transition-transform duration-200">
-              <FaCode className="text-white text-lg" />
-            </div>
-            <span className="text-lg font-semibold text-gray-900 dark:text-white hidden sm:block">
-              30 Days of C++
-            </span>
-          </Link>
+    <nav className="fixed inset-x-0 top-0 z-50 border-b border-slate-200/80 bg-white/85 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/80">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+        <Link to="/" className="group flex items-center gap-3" aria-label="30 Days of C++ home">
+          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-slate-950 font-mono text-xs font-bold text-white shadow-sm transition-transform group-hover:scale-105 dark:bg-white dark:text-slate-950">
+            C+
+          </span>
+          <span className="text-sm font-bold tracking-[-0.02em] text-slate-950 dark:text-white sm:text-base">
+            30 Days of C++
+          </span>
+        </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-1">
-            {navLinks.map((link) => (
-              <Link
-                key={link.path}
-                to={link.path}
-                className={`px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${
-                  isActive(link.path)
-                    ? "bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400"
-                    : "text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800"
-                }`}
-              >
-                {link.label}
-              </Link>
-            ))}
-            
-            <div className="ml-4 flex items-center space-x-2">
-              <a
-                href="https://github.com/Bhanu-partap-13/30-Days-Of-CPP"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group relative inline-flex items-center gap-2 rounded-xl border border-gray-200 bg-white px-3 py-2 text-sm font-semibold text-gray-700 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-300 hover:bg-amber-50 hover:text-amber-700 hover:shadow dark:border-gray-700 dark:bg-gray-900 dark:text-gray-200 dark:hover:border-amber-400/60 dark:hover:bg-amber-500/10 dark:hover:text-amber-300"
-                aria-label="Star us on GitHub"
-                title="Star us on GitHub"
-              >
-                <span className="relative inline-flex items-center justify-center">
-                  <FaGithub className="h-5 w-5" />
-                  <FaStar className="absolute -right-2 -top-2 h-3 w-3 text-amber-400 transition-transform group-hover:scale-110" />
-                </span>
-                <span className="hidden lg:inline">Star us on GitHub</span>
-              </a>
-              <button
-                onClick={toggleTheme}
-                className="p-2 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
-                aria-label="Toggle theme"
-              >
-                {theme === 'dark' ? <FaSun className="w-5 h-5" /> : <FaMoon className="w-5 h-5" />}
-              </button>
-            </div>
-          </div>
-
-          {/* Mobile menu button */}
-          <div className="md:hidden flex items-center space-x-2">
-            <button
-              onClick={toggleTheme}
-              className="p-2 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800"
-              aria-label="Toggle theme"
+        <div className="hidden items-center gap-1 md:flex">
+          {navLinks.map((link) => (
+            <Link
+              key={link.path}
+              to={link.path}
+              className={cn(
+                buttonVariants({ variant: "ghost", size: "sm" }),
+                isActive(link.path) &&
+                  "bg-slate-100 text-slate-950 dark:bg-slate-800 dark:text-white"
+              )}
             >
-              {theme === 'dark' ? <FaSun className="w-5 h-5" /> : <FaMoon className="w-5 h-5" />}
-            </button>
-            <button
-              onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="p-2 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800"
-              aria-label="Toggle menu"
-            >
-              {isMenuOpen ? <HiX className="w-6 h-6" /> : <HiMenuAlt3 className="w-6 h-6" />}
-            </button>
-          </div>
+              {link.label}
+            </Link>
+          ))}
         </div>
 
-        {/* Mobile Navigation */}
-        {isMenuOpen && (
-          <div className="md:hidden py-4 space-y-2 border-t border-gray-200 dark:border-gray-800">
+        <div className="hidden items-center gap-2 md:flex">
+          <Button variant="ghost" size="icon" onClick={toggleTheme} aria-label="Toggle color theme">
+            {theme === "dark" ? <FaSun /> : <FaMoon />}
+          </Button>
+          <a
+            href="https://github.com/Bhanu-partap-13/30-Days-Of-CPP"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={buttonVariants({ variant: "secondary", size: "sm" })}
+          >
+            <FaGithub /> GitHub
+          </a>
+        </div>
+
+        <div className="flex items-center gap-1 md:hidden">
+          <Button variant="ghost" size="icon" onClick={toggleTheme} aria-label="Toggle color theme">
+            {theme === "dark" ? <FaSun /> : <FaMoon />}
+          </Button>
+          <Button
+            variant="ghost"
+            size="icon"
+            onClick={() => setIsMenuOpen((open) => !open)}
+            aria-label="Toggle navigation menu"
+            aria-expanded={isMenuOpen}
+          >
+            {isMenuOpen ? <HiX className="text-xl" /> : <HiMenuAlt3 className="text-xl" />}
+          </Button>
+        </div>
+      </div>
+
+      {isMenuOpen && (
+        <div className="border-t border-slate-200 bg-white px-4 py-4 shadow-xl dark:border-slate-800 dark:bg-slate-950 md:hidden">
+          <div className="mx-auto grid max-w-7xl gap-1">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
                 onClick={() => setIsMenuOpen(false)}
-                className={`block px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
-                  isActive(link.path)
-                    ? "bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400"
-                    : "text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800"
-                }`}
+                className={cn(
+                  "rounded-lg px-3 py-3 text-sm font-semibold text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800",
+                  isActive(link.path) &&
+                    "bg-slate-100 text-slate-950 dark:bg-slate-800 dark:text-white"
+                )}
               >
                 {link.label}
               </Link>
@@ -118,17 +99,13 @@ const Navbar = () => {
               href="https://github.com/Bhanu-partap-13/30-Days-Of-CPP"
               target="_blank"
               rel="noopener noreferrer"
-              className="group mt-2 flex items-center justify-between rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm font-semibold text-amber-700 transition-colors hover:bg-amber-100 dark:border-amber-500/40 dark:bg-amber-500/10 dark:text-amber-300 dark:hover:bg-amber-500/20"
+              className="mt-2 flex items-center gap-2 rounded-lg border border-slate-200 px-3 py-3 text-sm font-semibold dark:border-slate-800"
             >
-              <span className="flex items-center gap-2">
-                <FaGithub className="text-base" />
-                Star us on GitHub
-              </span>
-              <FaStar className="text-xs transition-transform group-hover:scale-110" />
+              <FaGithub /> View on GitHub
             </a>
           </div>
-        )}
-      </div>
+        </div>
+      )}
     </nav>
   );
 };
