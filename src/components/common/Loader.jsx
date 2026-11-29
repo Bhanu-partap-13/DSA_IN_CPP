@@ -6,5 +6,5 @@ const Loader = () => (
   </div>
 );
 
-export default Loader; 
+export default Loader;
 // 30 Days of C++ - By bhanu partap - learn more about me at https://github.com/Bhanu-partap-13
