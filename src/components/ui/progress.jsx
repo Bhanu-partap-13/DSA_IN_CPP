@@ -5,7 +5,10 @@ function Progress({ value = 0, className, indicatorClassName, ...props }) {
 
   return (
     <div
-      className={cn("h-2 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800", className)}
+      className={cn(
+        "h-2 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800",
+        className
+      )}
       role="progressbar"
       aria-valuemin="0"
       aria-valuemax="100"
