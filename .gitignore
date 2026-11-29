@@ -1,9 +1,16 @@
 # Dependencies
 node_modules/
 
+# Alternative package-manager artifacts (this project uses npm)
+pnpm-lock.yaml
+pnpm-workspace.yaml
+yarn.lock
+
 # Build outputs
 dist/
 build/
+out/
+.tmp-*/
 *.exe
 *.out
 *.o
@@ -15,6 +22,8 @@ build/
 .env.development.local
 .env.test.local
 .env.production.local
+.env.*
+!.env.example
 
 # Logs
 npm-debug.log*
@@ -31,6 +40,7 @@ desktop.ini
 # IDE files
 .vscode/
 .idea/
+.history/
 *.swp
 *.swo
 *~
@@ -39,6 +49,7 @@ desktop.ini
 *.tmp
 tempCodeRunnerFile.cpp
 temp/
+tmp/
 
 # C++ compiled files
 *.exe
@@ -55,6 +66,14 @@ temp/
 .cache/
 .parcel-cache/
 .vite/
+.eslintcache
+.prettier-cache
+*.tsbuildinfo
+.turbo/
+
+# Local deployment state
+.vercel/
+.netlify/
 
 # Testing
 coverage/
