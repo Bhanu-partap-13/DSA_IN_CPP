@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import contentIndex from "./data/contentIndex.json";
+import contentIndex from "../data/contentIndex.json";
 
 describe("App", () => {
   it("has generated content index sections", () => {

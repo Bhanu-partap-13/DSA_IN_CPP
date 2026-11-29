@@ -1,8 +1,9 @@
-import React, { Suspense, useEffect } from "react";
+import React, { Suspense } from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { Toaster } from "react-hot-toast";
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
+import RouteScrollManager from "../components/layout/RouteScrollManager";
 import Loader from "../components/common/Loader";
 import { ThemeProvider } from "./providers/ThemeProvider";
 
@@ -18,14 +19,10 @@ const OopsLectures = React.lazy(() => import("../features/oops/OopsIndexPage"));
 const OopsLectureFiles = React.lazy(() => import("../features/oops/OopsLecturePage"));
 
 function App() {
-  useEffect(() => {
-    // Enable smooth scrolling
-    document.documentElement.style.scrollBehavior = "smooth";
-  }, []);
-
   return (
     <ThemeProvider>
       <Router>
+        <RouteScrollManager />
         <div className="flex min-h-screen flex-col bg-white transition-colors duration-300 dark:bg-slate-950">
           <Navbar />
           <Toaster />

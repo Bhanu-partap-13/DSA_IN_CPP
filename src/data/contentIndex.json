@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:33:16.851Z",
+  "generatedAt": "2026-11-29T10:26:59.792Z",
   "days": {
     "Day01": [
       "datatypes.cpp",
@@ -17,12 +17,40 @@
       "primesieve.cpp",
       "readme.md"
     ],
-    "Day03": ["Enumeration.cpp", "readme.md", "structure.cpp", "Union.cpp"],
-    "Day04": ["inlinefn.cpp", "readme.md", "static.cpp"],
-    "Day05": ["default.cpp", "manipulator.cpp", "readme.md"],
-    "Day06": ["fnOverloading.cpp", "friendfn.cpp", "readme.md", "scoperules.cpp"],
-    "Day07": ["function.cpp", "pointer.cpp", "readme.md", "Recursion.cpp"],
-    "Day08": ["arithmetic.cpp", "pointertopointer.cpp", "readme.md", "voidpointer.cpp"],
+    "Day03": [
+      "Enumeration.cpp",
+      "readme.md",
+      "structure.cpp",
+      "Union.cpp"
+    ],
+    "Day04": [
+      "inlinefn.cpp",
+      "readme.md",
+      "static.cpp"
+    ],
+    "Day05": [
+      "default.cpp",
+      "manipulator.cpp",
+      "readme.md"
+    ],
+    "Day06": [
+      "fnOverloading.cpp",
+      "friendfn.cpp",
+      "readme.md",
+      "scoperules.cpp"
+    ],
+    "Day07": [
+      "function.cpp",
+      "pointer.cpp",
+      "readme.md",
+      "Recursion.cpp"
+    ],
+    "Day08": [
+      "arithmetic.cpp",
+      "pointertopointer.cpp",
+      "readme.md",
+      "voidpointer.cpp"
+    ],
     "Day09": [
       "classpointer.cpp",
       "pointertoobject.cpp",
@@ -30,10 +58,28 @@
       "readme.md",
       "thispointer.cpp"
     ],
-    "Day10": ["1DArray.cpp", "2DArray.cpp", "ArrayOfObjects.cpp", "readme.md"],
-    "Day11": ["memeberfn.cpp", "modifiers.cpp", "readme.md"],
-    "Day12": ["constructor.cpp", "deconstructor.cpp", "readme.md"],
-    "Day13": ["copy.cpp", "initializerlist.cpp", "Parametrized.cpp", "readme.md"],
+    "Day10": [
+      "1DArray.cpp",
+      "2DArray.cpp",
+      "ArrayOfObjects.cpp",
+      "readme.md"
+    ],
+    "Day11": [
+      "memeberfn.cpp",
+      "modifiers.cpp",
+      "readme.md"
+    ],
+    "Day12": [
+      "constructor.cpp",
+      "deconstructor.cpp",
+      "readme.md"
+    ],
+    "Day13": [
+      "copy.cpp",
+      "initializerlist.cpp",
+      "Parametrized.cpp",
+      "readme.md"
+    ],
     "Day14": [
       "data.txt",
       "example.txt",
@@ -42,20 +88,74 @@
       "readme.md",
       "sequentialaccess.cpp"
     ],
-    "Day15": ["operatoroverloading.cpp", "readme.md", "unaryoperator.cpp"],
-    "Day16": ["binaryop.cpp", "readme.md", "unaryop.cpp"],
-    "Day17": ["readme.md", "typeconversion.cpp"],
-    "Day18": ["basictoclass.cpp", "classtobasic.cpp", "classtoclass.cpp", "readme.md"],
-    "Day19": ["inheritance.cpp", "readme.md"],
-    "Day20": ["readme.md", "typesofinheritance.cpp"],
-    "Day21": ["ambiguity.cpp", "readme.md", "virtual.cpp"],
-    "Day22": ["dma.cpp", "readme.md"],
-    "Day23": ["memoryleak.cpp", "readme.md", "virtualDestructor.cpp"],
-    "Day24": ["polymorphism.cpp", "purevirtual.cpp", "readme.md", "virtualfn.cpp"],
-    "Day25": ["abstractclass.cpp", "concreteclass.cpp", "readme.md", "refrentialclass.cpp"],
-    "Day26": ["earlybinding.cpp", "latebinding.cpp", "readme.md"],
-    "Day27": ["exceptionhandling.cpp", "readme.md"],
-    "Day28": ["readme.md", "rethrowing.cpp", "templates.cpp"],
+    "Day15": [
+      "operatoroverloading.cpp",
+      "readme.md",
+      "unaryoperator.cpp"
+    ],
+    "Day16": [
+      "binaryop.cpp",
+      "readme.md",
+      "unaryop.cpp"
+    ],
+    "Day17": [
+      "readme.md",
+      "typeconversion.cpp"
+    ],
+    "Day18": [
+      "basictoclass.cpp",
+      "classtobasic.cpp",
+      "classtoclass.cpp",
+      "readme.md"
+    ],
+    "Day19": [
+      "inheritance.cpp",
+      "readme.md"
+    ],
+    "Day20": [
+      "readme.md",
+      "typesofinheritance.cpp"
+    ],
+    "Day21": [
+      "ambiguity.cpp",
+      "readme.md",
+      "virtual.cpp"
+    ],
+    "Day22": [
+      "dma.cpp",
+      "readme.md"
+    ],
+    "Day23": [
+      "memoryleak.cpp",
+      "readme.md",
+      "virtualDestructor.cpp"
+    ],
+    "Day24": [
+      "polymorphism.cpp",
+      "purevirtual.cpp",
+      "readme.md",
+      "virtualfn.cpp"
+    ],
+    "Day25": [
+      "abstractclass.cpp",
+      "concreteclass.cpp",
+      "readme.md",
+      "refrentialclass.cpp"
+    ],
+    "Day26": [
+      "earlybinding.cpp",
+      "latebinding.cpp",
+      "readme.md"
+    ],
+    "Day27": [
+      "exceptionhandling.cpp",
+      "readme.md"
+    ],
+    "Day28": [
+      "readme.md",
+      "rethrowing.cpp",
+      "templates.cpp"
+    ],
     "Day29": [
       "doublets.cpp",
       "greater.cpp",
@@ -67,7 +167,10 @@
       "templateinheritance.cpp",
       "threeLargest.cpp"
     ],
-    "Day30": ["readme.md", "stl.cpp"]
+    "Day30": [
+      "readme.md",
+      "stl.cpp"
+    ]
   },
   "leetcode": [
     "3.cpp",
@@ -140,10 +243,24 @@
     "teleporters.cpp"
   ],
   "oops": {
-    "Lecture1": ["classes.cpp", "memoryallocate.cpp", "sizeofvar.cpp"],
-    "Lecture2": ["constructor.cpp", "destructor.cpp"],
-    "Lecture3": ["abstraction.cpp", "encapsulation.cpp", "static.cpp"],
-    "Lecture4": ["basics.cpp", "ppp.cpp"],
+    "Lecture1": [
+      "classes.cpp",
+      "memoryallocate.cpp",
+      "sizeofvar.cpp"
+    ],
+    "Lecture2": [
+      "constructor.cpp",
+      "destructor.cpp"
+    ],
+    "Lecture3": [
+      "abstraction.cpp",
+      "encapsulation.cpp",
+      "static.cpp"
+    ],
+    "Lecture4": [
+      "basics.cpp",
+      "ppp.cpp"
+    ],
     "Lecture5": [
       "hierarichal.cpp",
       "hybrid.cpp",
@@ -152,8 +269,14 @@
       "singlelevel.cpp",
       "types.cpp"
     ],
-    "Lecture6": ["compile.cpp", "types.cpp", "virtualfn.cpp"],
-    "Lecture7": ["exception.cpp"]
+    "Lecture6": [
+      "compile.cpp",
+      "types.cpp",
+      "virtualfn.cpp"
+    ],
+    "Lecture7": [
+      "exception.cpp"
+    ]
   },
   "topics": {
     "Array": [
@@ -168,8 +291,16 @@
       "twoSum.cpp",
       "twoSumOptimized.cpp"
     ],
-    "Bit Manuplation": ["bintodec.cpp", "dectoBinary.cpp", "swap.cpp"],
-    "Graphs": ["cycledetectioninUDG.cpp", "dfs.cpp", "dijkstra.cpp"],
+    "Bit Manuplation": [
+      "bintodec.cpp",
+      "dectoBinary.cpp",
+      "swap.cpp"
+    ],
+    "Graphs": [
+      "cycledetectioninUDG.cpp",
+      "dfs.cpp",
+      "dijkstra.cpp"
+    ],
     "heaps": [
       "binaryTreeToMaxheap.cpp",
       "convestBSTtoMaxHeap.cpp",
@@ -185,8 +316,17 @@
       "lruCache.cpp",
       "reverseLL.cpp"
     ],
-    "NumberTheory": ["allprimeFactors.cpp", "binary.cpp", "primeFactor.cpp"],
-    "Pattern Matching": ["01.cpp", "02.cpp", "03.cpp", "pascal.cpp"],
+    "NumberTheory": [
+      "allprimeFactors.cpp",
+      "binary.cpp",
+      "primeFactor.cpp"
+    ],
+    "Pattern Matching": [
+      "01.cpp",
+      "02.cpp",
+      "03.cpp",
+      "pascal.cpp"
+    ],
     "Queue": [
       "arraywithqueue.cpp",
       "basics.cpp",
@@ -195,7 +335,9 @@
       "queueu.cpp",
       "stackusingqueue.cpp"
     ],
-    "Recursion": ["towerofHanoi.cpp"],
+    "Recursion": [
+      "towerofHanoi.cpp"
+    ],
     "Search": [
       "binarySearch.cpp",
       "binarySearch2.cpp",
@@ -213,7 +355,13 @@
       "quicksort.cpp",
       "selectionSort.cpp"
     ],
-    "Stacks": ["intro.cpp", "nextgre.cpp", "pregre.cpp", "removeDup.cpp", "validParenthesis.cpp"],
+    "Stacks": [
+      "intro.cpp",
+      "nextgre.cpp",
+      "pregre.cpp",
+      "removeDup.cpp",
+      "validParenthesis.cpp"
+    ],
     "Tree": [
       "balancedtree.cpp",
       "boundaryTraversal.cpp",
