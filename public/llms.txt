@@ -1,0 +1,66 @@
+# Loopcraft
+
+> Learn C++ through structured lessons, data structures, and readable competitive-programming solutions.
+
+Loopcraft is an open C++ learning resource created by Bhanu Partap. It contains a 30-day curriculum, data-structure examples, object-oriented programming lectures, and readable competitive-programming solutions.
+
+## Primary sections
+
+- [C++ curriculum](https://loopcraft-cpp.vercel.app/#curriculum): Thirty structured learning days with source examples.
+- [Data structures and algorithms](https://loopcraft-cpp.vercel.app/all-topics): Topic-organized C++ implementations.
+- [LeetCode C++ solutions](https://loopcraft-cpp.vercel.app/leetcode): Searchable solution library with individual canonical pages.
+- [Codeforces solutions](https://loopcraft-cpp.vercel.app/codeforces): Competitive-programming implementations.
+- [Object-oriented C++ lectures](https://loopcraft-cpp.vercel.app/oops): Classes, inheritance, polymorphism, and related concepts.
+
+## LeetCode solution pages
+
+- [LeetCode 3: Longest Substring Without Repeating Characters](https://loopcraft-cpp.vercel.app/leetcode/3-longest-substring-without-repeating-characters): Medium; Sliding Window, Hash Table.
+- [LeetCode 4: Median of Two Sorted Arrays](https://loopcraft-cpp.vercel.app/leetcode/4-median-of-two-sorted-arrays): Hard; Binary Search, Divide and Conquer.
+- [LeetCode 15: 3Sum](https://loopcraft-cpp.vercel.app/leetcode/15-3sum): Medium; Two Pointers, Sorting.
+- [LeetCode 16: 3Sum Closest](https://loopcraft-cpp.vercel.app/leetcode/16-3sum-closest): Medium; Two Pointers, Sorting.
+- [LeetCode 18: 4Sum](https://loopcraft-cpp.vercel.app/leetcode/18-4sum): Medium; Two Pointers, Sorting.
+- [LeetCode 33: Search in Rotated Sorted Array](https://loopcraft-cpp.vercel.app/leetcode/33-search-in-rotated-sorted-array): Medium; Binary Search, Array.
+- [LeetCode 34: Find First and Last Position of Element in Sorted Array](https://loopcraft-cpp.vercel.app/leetcode/34-find-first-and-last-position-of-element-in-sorted-array): Medium; Binary Search, Array.
+- [LeetCode 50: Pow(x, n)](https://loopcraft-cpp.vercel.app/leetcode/50-powx-n): Medium; Math, Recursion.
+- [LeetCode 51: N-Queens](https://loopcraft-cpp.vercel.app/leetcode/51-n-queens): Hard; Backtracking, Matrix.
+- [LeetCode 53: Maximum Subarray](https://loopcraft-cpp.vercel.app/leetcode/53-maximum-subarray): Medium; Dynamic Programming, Kadane's Algorithm.
+- [LeetCode 70: Climbing Stairs](https://loopcraft-cpp.vercel.app/leetcode/70-climbing-stairs): Easy; Dynamic Programming, Memoization.
+- [LeetCode 74: Search a 2D Matrix](https://loopcraft-cpp.vercel.app/leetcode/74-search-a-2d-matrix): Medium; Binary Search, Matrix.
+- [LeetCode 78: Subsets](https://loopcraft-cpp.vercel.app/leetcode/78-subsets): Medium; Backtracking, Bit Manipulation.
+- [LeetCode 98: Validate Binary Search Tree](https://loopcraft-cpp.vercel.app/leetcode/98-validate-binary-search-tree): Medium; Binary Tree, Depth-First Search.
+- [LeetCode 110: Balanced Binary Tree](https://loopcraft-cpp.vercel.app/leetcode/110-balanced-binary-tree): Easy; Binary Tree, Depth-First Search.
+- [LeetCode 153: Find Minimum in Rotated Sorted Array](https://loopcraft-cpp.vercel.app/leetcode/153-find-minimum-in-rotated-sorted-array): Medium; Binary Search, Array.
+- [LeetCode 207: Course Schedule](https://loopcraft-cpp.vercel.app/leetcode/207-course-schedule): Medium; Graph, Topological Sort.
+- [LeetCode 210: Course Schedule II](https://loopcraft-cpp.vercel.app/leetcode/210-course-schedule-ii): Medium; Graph, Topological Sort.
+- [LeetCode 215: Kth Largest Element in an Array](https://loopcraft-cpp.vercel.app/leetcode/215-kth-largest-element-in-an-array): Medium; Heap, Quickselect.
+- [LeetCode 239: Sliding Window Maximum](https://loopcraft-cpp.vercel.app/leetcode/239-sliding-window-maximum): Hard; Monotonic Queue, Sliding Window.
+- [LeetCode 319: Bulb Switcher](https://loopcraft-cpp.vercel.app/leetcode/319-bulb-switcher): Medium; Math, Number Theory.
+- [LeetCode 438: Find All Anagrams in a String](https://loopcraft-cpp.vercel.app/leetcode/438-find-all-anagrams-in-a-string): Medium; Sliding Window, Hash Table.
+- [LeetCode 547: Number of Provinces](https://loopcraft-cpp.vercel.app/leetcode/547-number-of-provinces): Medium; Graph, Depth-First Search.
+- [LeetCode 560: Subarray Sum Equals K](https://loopcraft-cpp.vercel.app/leetcode/560-subarray-sum-equals-k): Medium; Prefix Sum, Hash Table.
+- [LeetCode 622: Design Circular Queue](https://loopcraft-cpp.vercel.app/leetcode/622-design-circular-queue): Medium; Design, Queue.
+- [LeetCode 630: Course Schedule III](https://loopcraft-cpp.vercel.app/leetcode/630-course-schedule-iii): Hard; Greedy, Heap.
+- [LeetCode 643: Maximum Average Subarray I](https://loopcraft-cpp.vercel.app/leetcode/643-maximum-average-subarray-i): Easy; Sliding Window, Array.
+- [LeetCode 680: Valid Palindrome II](https://loopcraft-cpp.vercel.app/leetcode/680-valid-palindrome-ii): Easy; Two Pointers, String.
+- [LeetCode 802: Find Eventual Safe States](https://loopcraft-cpp.vercel.app/leetcode/802-find-eventual-safe-states): Medium; Graph, Topological Sort.
+- [LeetCode 1009: Complement of Base 10 Integer](https://loopcraft-cpp.vercel.app/leetcode/1009-complement-of-base-10-integer): Easy; Bit Manipulation, Math.
+- [LeetCode 1047: Remove All Adjacent Duplicates In String](https://loopcraft-cpp.vercel.app/leetcode/1047-remove-all-adjacent-duplicates-in-string): Easy; Stack, String.
+- [LeetCode 1385: Find the Distance Value Between Two Arrays](https://loopcraft-cpp.vercel.app/leetcode/1385-find-the-distance-value-between-two-arrays): Easy; Array, Binary Search.
+- [LeetCode 1523: Count Odd Numbers in an Interval Range](https://loopcraft-cpp.vercel.app/leetcode/1523-count-odd-numbers-in-an-interval-range): Easy; Math.
+- [LeetCode 1524: Number of Sub-arrays With Odd Sum](https://loopcraft-cpp.vercel.app/leetcode/1524-number-of-sub-arrays-with-odd-sum): Medium; Prefix Sum, Dynamic Programming.
+- [LeetCode 1636: Sort Array by Increasing Frequency](https://loopcraft-cpp.vercel.app/leetcode/1636-sort-array-by-increasing-frequency): Easy; Sorting, Hash Table.
+- [LeetCode 1760: Minimum Limit of Balls in a Bag](https://loopcraft-cpp.vercel.app/leetcode/1760-minimum-limit-of-balls-in-a-bag): Medium; Binary Search, Greedy.
+- [LeetCode 1980: Find Unique Binary String](https://loopcraft-cpp.vercel.app/leetcode/1980-find-unique-binary-string): Medium; Backtracking, String.
+- [LeetCode 1984: Minimum Difference Between Highest and Lowest of K Scores](https://loopcraft-cpp.vercel.app/leetcode/1984-minimum-difference-between-highest-and-lowest-of-k-scores): Easy; Sorting, Sliding Window.
+- [LeetCode 2243: Calculate Digit Sum of a String](https://loopcraft-cpp.vercel.app/leetcode/2243-calculate-digit-sum-of-a-string): Easy; String, Simulation.
+- [LeetCode 2906: Construct Product Matrix](https://loopcraft-cpp.vercel.app/leetcode/2906-construct-product-matrix): Medium; Prefix Product, Matrix.
+- [LeetCode 2939: Maximum Xor Product](https://loopcraft-cpp.vercel.app/leetcode/2939-maximum-xor-product): Medium; Bit Manipulation, Greedy.
+- [LeetCode 3120: Count the Number of Special Characters I](https://loopcraft-cpp.vercel.app/leetcode/3120-count-the-number-of-special-characters-i): Easy; Hash Set, String.
+- [K-Sorted Array](https://loopcraft-cpp.vercel.app/leetcode/k-sorted-array): Practice; Heap, Array.
+- [Kth Smallest Element](https://loopcraft-cpp.vercel.app/leetcode/kth-smallest-element): Practice; Heap, Sorting.
+
+## Attribution
+
+- Author: [Bhanu Partap](https://github.com/Bhanu-partap-13)
+- Source repository: [DSA_IN_CPP](https://github.com/Bhanu-partap-13/DSA_IN_CPP)
+- License: MIT

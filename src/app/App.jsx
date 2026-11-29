@@ -34,6 +34,7 @@ function App() {
                 <Route path="/all-topics" element={<AllTopics />} />
                 <Route path="/topics/:topicName" element={<Topics />} />
                 <Route path="/leetcode" element={<Leetcode />} />
+                <Route path="/leetcode/:solutionSlug" element={<Leetcode />} />
                 <Route path="/problems" element={<Problems />} />
                 <Route path="/codeforces" element={<Codeforces />} />
                 <Route path="/oops" element={<OopsLectures />} />
