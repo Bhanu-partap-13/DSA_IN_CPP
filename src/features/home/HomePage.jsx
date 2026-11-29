@@ -39,11 +39,11 @@ const moveCtaSpotlight = (event) => {
   const bounds = event.currentTarget.getBoundingClientRect();
   event.currentTarget.style.setProperty("--spotlight-x", `${event.clientX - bounds.left}px`);
   event.currentTarget.style.setProperty("--spotlight-y", `${event.clientY - bounds.top}px`);
-  event.currentTarget.style.setProperty("--spotlight-opacity", "1");
 };
 
-const hideCtaSpotlight = (event) => {
-  event.currentTarget.style.setProperty("--spotlight-opacity", "0");
+const resetCtaSpotlight = (event) => {
+  event.currentTarget.style.setProperty("--spotlight-x", "50%");
+  event.currentTarget.style.setProperty("--spotlight-y", "0px");
 };
 
 const Home = () => {
@@ -315,18 +315,16 @@ const Home = () => {
         <div
           className="relative overflow-hidden rounded-3xl bg-slate-950 px-6 py-14 text-center text-white shadow-2xl shadow-violet-500/10 sm:px-12 sm:py-20 dark:border dark:border-slate-800"
           onPointerMove={moveCtaSpotlight}
-          onPointerLeave={hideCtaSpotlight}
-          style={{ "--spotlight-opacity": 0 }}
+          onPointerLeave={resetCtaSpotlight}
+          style={{ "--spotlight-x": "50%", "--spotlight-y": "0px" }}
         >
           <div className="cta-grid absolute inset-0 opacity-25" />
-          <div className="absolute left-1/2 top-0 h-72 w-72 -translate-x-1/2 rounded-full bg-violet-500/30 blur-3xl" />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 transition-opacity duration-300"
+            className="pointer-events-none absolute inset-0"
             style={{
-              opacity: "var(--spotlight-opacity)",
               background:
-                "radial-gradient(240px circle at var(--spotlight-x, 50%) var(--spotlight-y, 50%), rgba(255,255,255,0.12), transparent 70%), radial-gradient(520px circle at var(--spotlight-x, 50%) var(--spotlight-y, 50%), rgba(124,58,237,0.34), transparent 65%)",
+                "radial-gradient(520px circle at var(--spotlight-x) var(--spotlight-y), rgba(124,58,237,0.34), transparent 65%)",
             }}
           />
           <div className="relative mx-auto max-w-2xl">

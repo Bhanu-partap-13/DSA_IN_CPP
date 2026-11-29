@@ -61,8 +61,8 @@ const OopsLectureFiles = () => {
   }
 
   return (
-    <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <div className="min-h-screen bg-slate-50 dark:bg-slate-950">
+      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -70,21 +70,21 @@ const OopsLectureFiles = () => {
         >
           <Link
             to="/oops"
-            className="inline-flex items-center text-cyan-600 dark:text-cyan-400 hover:text-cyan-700 dark:hover:text-cyan-300 mb-4"
+            className="mb-4 inline-flex items-center font-medium text-violet-600 transition-colors hover:text-violet-700 dark:text-violet-300 dark:hover:text-violet-200"
           >
             <FiArrowLeft className="mr-2" />
-            Back to OOPS Lectures
+            Back to OOP Lectures
           </Link>
-          <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">
+          <h1 className="text-3xl font-semibold tracking-[-0.045em] text-slate-950 dark:text-white md:text-4xl">
             {lectureName}
           </h1>
-          <p className="text-gray-600 dark:text-gray-400 mt-2">
+          <p className="mt-2 text-slate-600 dark:text-slate-400">
             {files.length} {files.length === 1 ? "file" : "files"} available
           </p>
         </motion.div>
 
         {files.length === 0 ? (
-          <div className="text-center py-20 text-gray-500 dark:text-gray-400 text-lg">
+          <div className="py-20 text-center text-lg text-slate-500 dark:text-slate-400">
             No files available for this lecture.
           </div>
         ) : (
@@ -94,17 +94,17 @@ const OopsLectureFiles = () => {
               animate={{ opacity: 1, x: 0 }}
               className="lg:col-span-1"
             >
-              <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-4 sticky top-20">
-                <h2 className="text-lg font-semibold text-gray-900 dark:text-white mb-4">Files</h2>
-                <div className="space-y-2 max-h-[calc(100vh-200px)] overflow-y-auto">
+              <div className="sticky top-20 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+                <h2 className="mb-4 text-lg font-semibold text-slate-950 dark:text-white">Files</h2>
+                <div className="max-h-[calc(100vh-200px)] space-y-2 overflow-y-auto">
                   {files.map((file) => (
                     <button
                       key={file}
                       onClick={() => setSelectedFile(file)}
                       className={`w-full text-left px-3 py-2 rounded-lg text-sm transition-colors flex items-center ${
                         selectedFile === file
-                          ? "bg-cyan-50 dark:bg-cyan-900/20 text-cyan-600 dark:text-cyan-400 font-medium"
-                          : "text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700"
+                          ? "bg-violet-50 font-medium text-violet-700 dark:bg-violet-500/10 dark:text-violet-300"
+                          : "text-slate-700 hover:bg-slate-100 hover:text-violet-700 dark:text-slate-300 dark:hover:bg-white/[0.05] dark:hover:text-violet-300"
                       }`}
                     >
                       <FiFileText className="mr-2 flex-shrink-0" />
@@ -120,8 +120,8 @@ const OopsLectureFiles = () => {
               animate={{ opacity: 1, x: 0 }}
               className="lg:col-span-3"
             >
-              <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 border border-gray-200 dark:border-gray-700">
-                <h2 className="text-xl font-semibold text-gray-900 dark:text-white mb-4">
+              <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+                <h2 className="mb-4 text-xl font-semibold text-slate-950 dark:text-white">
                   {selectedFile}
                 </h2>
                 {loading ? (
@@ -131,7 +131,7 @@ const OopsLectureFiles = () => {
                 ) : fileContent ? (
                   <CodeBlock code={fileContent} language="cpp" fileName={selectedFile} />
                 ) : (
-                  <div className="text-center py-12 text-gray-500 dark:text-gray-400">
+                  <div className="py-12 text-center text-slate-500 dark:text-slate-400">
                     Select a file to view its content
                   </div>
                 )}
